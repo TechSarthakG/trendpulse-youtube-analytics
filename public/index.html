@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrendPulse Analytics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="brand">
+      ▶ TrendPulse
+    </div>
+
+    <p class="menu-label">WORKSPACE</p>
+
+    <nav>
+      <a href="#overview">▦ Overview</a>
+      <a href="#trending">▶ Trending Videos</a>
+    </nav>
+  </aside>
+
+  <main class="dashboard">
+
+    <header class="topbar">
+      <span>YouTube Analytics</span>
+     <select id="region" class="badge">
+  <option value="US">United States</option>
+  <option value="IN">India</option>
+  <option value="GB">United Kingdom</option>
+  <option value="CA">Canada</option>
+</select>
+    </header>
+
+    <section id="overview">
+      <p class="eyebrow">ANALYTICS WORKSPACE</p>
+      <h1>Trending Overview</h1>
+      <p class="subtitle">
+        Explore popular YouTube videos and their performance.
+      </p>
+
+      <div class="metrics">
+        <div class="metric-card">
+          <span>Trending Videos</span>
+          <h2 id="videoCount">—</h2>
+        </div>
+
+        <div class="metric-card">
+          <span>Total Views</span>
+          <h2 id="totalViews">—</h2>
+        </div>
+
+        <div class="metric-card">
+          <span>Total Likes</span>
+          <h2 id="totalLikes">—</h2>
+        </div>
+      </div>
+    </section>
+    <section class="analytics-panel">
+  <div class="section-header">
+    <h2>Video Performance</h2>
+  </div>
+
+  <p class="subtitle">Views by video</p>
+
+  <div id="viewsChart"></div>
+</section>
+
+    <section id="trending">
+      <div class="section-header">
+        <h2>Trending Videos</h2>
+        <button id="refresh">↻ Refresh</button>
+      </div>
+      <input
+  type="search"
+  id="search"
+  placeholder="🔍 Search videos..."
+  aria-label="Search videos"
+>
+
+      <div id="videos"></div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
